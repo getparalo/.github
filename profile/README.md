@@ -3,7 +3,7 @@
   <img alt="Paralo. Golf clubs deserve better." src="assets/header-org-light.svg" width="100%">
 </picture>
 
-**Software for a timeless sport.** One system for your entire club. Tee sheet, competitions, live scoring, member app, wearable connectivity, EPOS, finance. Beautifully integrated.
+**Software for a timeless sport.** One system for your entire club. Tee sheet, competitions, live scoring, member app, wearable connectivity, POS, finance. Beautifully integrated.
 
 Built from scratch as one integrated system, not legacy software with bolt-on modules. Your data is hosted in the UK, encrypted, never shared, and exported in full if you ever leave.
 
@@ -26,7 +26,7 @@ Built from scratch as one integrated system, not legacy software with bolt-on mo
 | --- | --- |
 | **ClubOS** | The club's control plane. Tee sheet, competitions, membership, comms, finance. |
 | **Member app** | iPhone, Apple Watch and widgets. Scoring, booking, leaderboards. Quiet by design. |
-| **EPOS** | The till in the bar and pro shop, on the same member accounts as everything else. |
+| **POS** | The till in the bar and pro shop, on the same member accounts as everything else. |
 | **Clubhouse screens** | Live leaderboards and tee boards. |
 | **Club website** | Designed and built in-house, sharing one spine with the club system. |
 
